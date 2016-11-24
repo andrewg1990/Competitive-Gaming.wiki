@@ -1,1 +1,1 @@
-Interested in setting high scores in video games? Here you will find a database of games where you can add your score(s).
+Interested in video game high scores? Here you will find a database of games where you can add your score(s).
