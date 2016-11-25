@@ -15,5 +15,5 @@ US SET1
 Lives: 3.
 Bonus life: 7000
 
-**Donkey Kong Resources**  
+**Donkey Kong Resources:**  
 [Donkey Kong Forum](http://donkeykongforum.com)
