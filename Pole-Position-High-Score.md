@@ -1,4 +1,4 @@
-[66,060](http://www.twingalaxies.com/showthread.php/164395-Arcade-Pole-Position-Fuji-Speedway-Points-66-060-Graham-Ogilvie) by Graham Ogilvie achieved on November 19th, 2016 on Arcade. Video Starts at 2:20.  
+[66,060](http://www.twingalaxies.com/showthread.php/164395-Arcade-Pole-Position-Fuji-Speedway-Points-66-060-Graham-Ogilvie) by Full Video by Graham Ogilvie achieved on November 19th, 2016 on Arcade at Funspot. Video Starts at 2:20.  
 **Rules:**  
 8-Toggle Switch on Pole Position CPU PCB (at 9JA) for Atari Boards:
 1-5 = OFF,
