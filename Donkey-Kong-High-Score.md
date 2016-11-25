@@ -10,6 +10,10 @@ Number of Jumpman: 3.
 Score Level for Extra Jumpman: 7,000 Points.
 
 **MAME Rules:**  
-ROMSet: DKong
+ROMSet: DKong 
+US SET1
 Lives: 3.
 Bonus life: 7000
+
+**Donkey Kong Resources**  
+[Donkey Kong Forum](donkeykongforum.com)
