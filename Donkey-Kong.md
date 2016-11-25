@@ -6,8 +6,8 @@ Dip-Switch Bank:
 1-7 = OFF
 8 = ON/OFF [Upright/Cocktail]
 
-Number of Jumpman: 3
-Score Level for Extra Jumpman: 7,000 Points
+Number of Jumpman: 3.
+Score Level for Extra Jumpman: 7,000 Points.
 
 MAME Rules:
 ROMSet: DKong
