@@ -16,4 +16,4 @@ Lives: 3.
 Bonus life: 7000
 
 **Donkey Kong Resources**  
-[Donkey Kong Forum](www.donkeykongforum.com)
+[Donkey Kong Forum](donkeykongforum.com)
