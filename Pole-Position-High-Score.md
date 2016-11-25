@@ -14,4 +14,6 @@
 Game Time: 120 Seconds.
 Laps: 4.
 Practice Difficulty: "C" Rank.
-Extended Lap Difficulty: "G" Rank [75 - 51 - 57 - 61].
+Extended Lap Difficulty: "G" Rank [75 - 51 - 57 - 61].  
+**Resources:**  
+http://forums.arcade-museum.com/showthread.php?t=281561
