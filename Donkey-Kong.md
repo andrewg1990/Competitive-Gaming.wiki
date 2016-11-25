@@ -1,4 +1,15 @@
 **Donkey Kong**  
-1. [1,218,000]() Arcade  
-2. [1,206,900]() Arcade  
-3. [1,206,800]() MAME  
+[1,218,000](https://www.youtube.com/watch?v=23RNHhzMbew) by Wes Copeland achieved on May 5th, 2016 on Arcade.  
+ 
+Arcade Rules:  
+Dip-Switch Bank:
+1-7 = OFF
+8 = ON/OFF [Upright/Cocktail]
+
+Number of Jumpman: 3
+Score Level for Extra Jumpman: 7,000 Points
+
+MAME Rules:
+ROMSet: DKong
+Lives: 3
+Bonus life: 7000
